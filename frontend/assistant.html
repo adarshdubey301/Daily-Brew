@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Buddy AI — Daily Brew</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="promo-banner" class="promo-banner hidden" role="region" aria-label="Promotional Offer"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link">
+        <span class="brand-mark">DB</span>
+        <span class="brand-name">DAILY BREW</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main Navigation">
+        <a href="/">Home</a>
+        <a href="/products.html">Products</a>
+        <a href="/product.html?id=classic-cold-brew">Product Details</a>
+        <a href="/assistant.html" class="active">Brew Buddy AI</a>
+        <a href="/dashboard.html">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Brew Buddy AI Assistant</h1>
+      <p class="section-subtitle">
+        Powered by knowledge-base retrieval, SQLite response caching, and zero-LLM order-status shortcuts.
+      </p>
+
+      <div class="chat-shell">
+        <section class="chat-box" aria-label="Brew Buddy Chat">
+          <div class="chat-header">
+            <div>
+              <strong>Brew Buddy</strong>
+              <span style="font-size:0.8rem;opacity:0.85;margin-left:8px;">English &amp; Hinglish</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;">
+              <label for="chat-mode" style="font-size:0.82rem;">Mode:</label>
+              <select id="chat-mode" style="padding:5px 8px;border-radius:6px;border:none;font-size:0.82rem;">
+                <option value="improved" selected>Improved (Default)</option>
+                <option value="baseline">Baseline (Full KB)</option>
+              </select>
+              <button id="chat-clear" type="button" class="btn btn-gold" style="padding:6px 12px;font-size:0.82rem;">Clear</button>
+            </div>
+          </div>
+
+          <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+          <form id="chat-form" class="chat-form">
+            <input
+              id="chat-input"
+              class="chat-input"
+              type="text"
+              maxlength="500"
+              placeholder="Ask about cold brew, caffeine, storage, or your order..."
+              required
+              aria-label="Ask Brew Buddy"
+            />
+            <button id="chat-send" type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </section>
+
+        <aside class="card" style="display:flex;flex-direction:column;gap:14px;">
+          <h3>Suggested Questions</h3>
+          <p style="font-size:0.9rem;color:var(--muted);">Click any prompt to test retrieval, safety, Hinglish, or the order-status shortcut:</p>
+          <div class="chip-list">
+            <button type="button" class="chip-btn" data-question="How do I make cold brew at home?">How do I make cold brew at home?</button>
+            <button type="button" class="chip-btn" data-question="How much caffeine is in one 200 ml bottle?">Caffeine in one 200 ml bottle?</button>
+            <button type="button" class="chip-btn" data-question="Cold brew kitne din chalega?">Cold brew kitne din chalega?</button>
+            <button type="button" class="chip-btn" data-question="Is it okay to drink coffee during pregnancy?">Coffee during pregnancy?</button>
+            <button type="button" class="chip-btn" data-question="Where is my order?">Where is my order?</button>
+            <button type="button" class="chip-btn" data-question="How can I get a refund?">How can I get a refund?</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:var(--gold);font-size:1.1rem;">DAILY BREW</strong>
+        <p style="margin-top:8px;color:var(--border);">Safe, grounded customer support powered by Daily Brew KB.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+          <a href="/">Home</a>
+          <a href="/products.html">Products</a>
+          <a href="/dashboard.html">Analytics</a>
+        </div>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p style="margin-top:8px;color:var(--border);">support@dailybrew.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/assistant.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Daily Brew Cold Brew iced coffee glass and bottle">
+  <defs>
+    <radialGradient id="heroGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#D9A760" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2C1810" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="520" height="420" rx="28" fill="#2C1810"/>
+  <circle cx="260" cy="210" r="190" fill="url(#heroGlow)"/>
+  <!-- Iced coffee glass -->
+  <path d="M195 140 L325 140 L306 345 Q304 360 288 360 L232 360 Q216 360 214 345 Z" fill="#4A2718" stroke="#C69249" stroke-width="2.5"/>
+  <!-- Crema layer -->
+  <path d="M198 158 Q260 172 322 158 L324 144 L196 144 Z" fill="#D4A36A" opacity="0.85"/>
+  <!-- Ice cubes -->
+  <rect x="224" y="175" width="32" height="32" rx="6" transform="rotate(-12 240 191)" fill="#FBF7F2" opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.4"/>
+  <rect x="262" y="185" width="30" height="30" rx="6" transform="rotate(14 277 200)" fill="#FBF7F2" opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.35"/>
+  <rect x="236" y="220" width="34" height="34" rx="6" transform="rotate(8 253 237)" fill="#FBF7F2" opacity="0.22" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <!-- Coffee beans -->
+  <ellipse cx="135" cy="325" rx="18" ry="12" transform="rotate(-25 135 325)" fill="#5C3220" stroke="#C69249" stroke-width="1.2"/>
+  <ellipse cx="385" cy="318" rx="18" ry="12" transform="rotate(22 385 318)" fill="#5C3220" stroke="#C69249" stroke-width="1.2"/>
+  <ellipse cx="360" cy="348" rx="15" ry="10" transform="rotate(-12 360 348)" fill="#4A2718" stroke="#C69249" stroke-width="1"/>
+  <!-- Badge -->
+  <rect x="172" y="56" width="176" height="34" rx="17" fill="#C69249"/>
+  <text x="260" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#2C1810" letter-spacing="1.2">18-HOUR COLD STEEPED</text>
+</svg>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics &amp; Evaluation — Daily Brew</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="promo-banner" class="promo-banner hidden" role="region" aria-label="Promotional Offer"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link">
+        <span class="brand-mark">DB</span>
+        <span class="brand-name">DAILY BREW</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main Navigation">
+        <a href="/">Home</a>
+        <a href="/products.html">Products</a>
+        <a href="/product.html?id=classic-cold-brew">Product Details</a>
+        <a href="/assistant.html">Brew Buddy AI</a>
+        <a href="/dashboard.html" class="active">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Analytics &amp; Cost Optimization Dashboard</h1>
+      <p id="provider-info" class="section-subtitle">Loading provider configuration...</p>
+
+      <section aria-label="Live Metrics">
+        <div id="metrics-grid" class="grid-4">
+          <div class="empty-state">Loading metrics...</div>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:24px;">
+        <h2 style="margin-bottom:12px;">LLM Call Savings (Cache + Order Shortcuts)</h2>
+        <div id="cache-chart"></div>
+      </section>
+
+      <section class="card" style="margin-top:24px;">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+          <div>
+            <h2>Baseline vs. Improved (15-Question Evaluation)</h2>
+            <p style="color:var(--muted);font-size:0.9rem;">Compares full-KB baseline against retrieval + order-shortcut improved assistant.</p>
+          </div>
+          <button id="run-eval-btn" type="button" class="btn btn-primary">Run 15-Question Evaluation</button>
+        </div>
+        <p id="eval-run-status" style="margin-bottom:12px;font-weight:600;color:var(--roast);"></p>
+        <div id="comparison-wrap"></div>
+        <div id="eval-results-wrap" style="margin-top:20px;"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:var(--gold);font-size:1.1rem;">DAILY BREW</strong>
+        <p style="margin-top:8px;color:var(--border);">Real SQLite telemetry &amp; evaluation results.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+          <a href="/">Home</a>
+          <a href="/products.html">Products</a>
+          <a href="/assistant.html">Brew Buddy AI</a>
+        </div>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p style="margin-top:8px;color:var(--border);">support@dailybrew.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "generated_at": "2026-12-03T04:47:49.683435+00:00",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "pricing": {
+    "input_price_per_m_usd": 0.1,
+    "output_price_per_m_usd": 0.4,
+    "usd_to_inr": 86.5
+  },
+  "rows": [
+    {
+      "version": "Baseline",
+      "total_questions": 15,
+      "llm_calls": 15,
+      "avg_input_tokens": 1789.3,
+      "avg_output_tokens": 187.9,
+      "estimated_cost_per_1000_inr": 21.98,
+      "avg_latency_s": 1.47,
+      "good_answers": null,
+      "errors": 0
+    },
+    {
+      "version": "Improved",
+      "total_questions": 15,
+      "llm_calls": 12,
+      "avg_input_tokens": 311.6,
+      "avg_output_tokens": 129.3,
+      "estimated_cost_per_1000_inr": 7.17,
+      "avg_latency_s": 1.09,
+      "good_answers": null,
+      "errors": 0
+    }
+  ]
+}

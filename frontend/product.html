@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Daily Brew</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="promo-banner" class="promo-banner hidden" role="region" aria-label="Promotional Offer"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link">
+        <span class="brand-mark">DB</span>
+        <span class="brand-name">DAILY BREW</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main Navigation">
+        <a href="/">Home</a>
+        <a href="/products.html">Products</a>
+        <a href="/product.html?id=classic-cold-brew" class="active">Product Details</a>
+        <a href="/assistant.html">Brew Buddy AI</a>
+        <a href="/dashboard.html">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px;">
+        <a href="/products.html" class="btn btn-outline">← Back to Products</a>
+        <div>
+          <label for="product-switcher" style="font-weight:600;margin-right:8px;">Switch Product:</label>
+          <select id="product-switcher" class="chat-input" style="width:auto;display:inline-block;"></select>
+        </div>
+      </div>
+
+      <div id="product-error" class="status-error" style="display:none;"></div>
+
+      <div id="product-detail-shell">
+        <div class="product-detail-grid card">
+          <div class="product-img-wrap" style="display:grid;place-items:center;padding:16px;">
+            <img id="detail-img" src="/assets/classic-cold-brew.svg" alt="Daily Brew bottle" style="max-height:360px;object-fit:contain;" />
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <h1 id="detail-name" style="font-size:2rem;"></h1>
+            <p id="detail-pack" style="color:var(--muted);font-weight:600;"></p>
+            <div class="price-row">
+              <span id="detail-price" class="price-current" style="font-size:1.7rem;"></span>
+              <span id="detail-mrp" class="price-mrp"></span>
+              <span id="detail-discount" class="price-discount"></span>
+            </div>
+            <p id="detail-desc"></p>
+
+            <div>
+              <h3>Key Benefits</h3>
+              <ul id="detail-benefits" class="detail-list" style="margin-top:8px;"></ul>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;">
+              <a href="/assistant.html" class="btn btn-primary">Ask Brew Buddy About This Product</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-top:24px;">
+          <section class="card">
+            <h3>Ingredients</h3>
+            <ul id="detail-ingredients" class="detail-list" style="margin-top:10px;"></ul>
+          </section>
+          <section class="card">
+            <h3>How to Serve</h3>
+            <ol id="detail-serve" class="detail-list" style="margin-top:10px;"></ol>
+          </section>
+        </div>
+
+        <section class="card" style="margin-top:24px;">
+          <h3>Frequently Asked Questions</h3>
+          <div id="detail-faqs" style="margin-top:10px;"></div>
+        </section>
+
+        <section style="margin-top:24px;">
+          <h3 style="margin-bottom:14px;">Customer Reviews</h3>
+          <div id="detail-reviews" class="grid-3"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:var(--gold);font-size:1.1rem;">DAILY BREW</strong>
+        <p style="margin-top:8px;color:var(--border);">Reusable JSON-driven product template.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+          <a href="/">Home</a>
+          <a href="/products.html">Products</a>
+          <a href="/assistant.html">Brew Buddy AI</a>
+        </div>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p style="margin-top:8px;color:var(--border);">support@dailybrew.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>

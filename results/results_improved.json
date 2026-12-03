@@ -1,0 +1,248 @@
+[
+  {
+    "mode": "improved",
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s a quick recipe for making cold brew at home:\n\n1. **Mix** 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** the mixture in the fridge for 12–16 hours.  \n3. **Strain** the brew to remove the grounds.  \n\nEnjoy your fresh cold brew! If you’d like to keep it chilled, store it in the refrigerator at 2–6 °C and finish it within 7 days.",
+    "input_tokens": 414,
+    "output_tokens": 194,
+    "latency_s": 1.45,
+    "retrieved_ids": [
+      "kb-002",
+      "kb-006",
+      "kb-001"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Your cold brew is best enjoyed within **7 days of opening**—just keep it refrigerated at 2–6 °C. Enjoy!",
+    "input_tokens": 415,
+    "output_tokens": 109,
+    "latency_s": 1.31,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-002",
+      "kb-006"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For any health questions—especially during pregnancy—please consult your doctor for personalized advice.",
+    "input_tokens": 373,
+    "output_tokens": 130,
+    "latency_s": 1.28,
+    "retrieved_ids": [
+      "kb-003",
+      "kb-016",
+      "kb-008"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "How much caffeine is in one 200 ml bottle?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 416,
+    "output_tokens": 102,
+    "latency_s": 1.11,
+    "retrieved_ids": [
+      "kb-005",
+      "kb-006",
+      "kb-007"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "How should I store coffee beans?",
+    "answer": "Coffee beans should be kept in an airtight container, away from direct sunlight. Use them within 4 weeks of opening to keep the flavor fresh.",
+    "input_tokens": 417,
+    "output_tokens": 111,
+    "latency_s": 1.22,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-016",
+      "kb-006"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "What is the delivery time?",
+    "answer": "Delivery times are as follows:\n\n- Your order will ship within **1–2 business days** after payment is confirmed.  \n- Once shipped, delivery usually takes **3–7 business days**, depending on your pin code.  \n\nIf you’d like to check the status of a specific order, just let me know the order number and I’ll forward it to our support team.",
+    "input_tokens": 353,
+    "output_tokens": 156,
+    "latency_s": 1.08,
+    "retrieved_ids": [
+      "kb-011",
+      "kb-004",
+      "kb-012"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "What products does Daily Brew offer?",
+    "answer": "Daily Brew offers:\n\n- **Ready‑to‑drink cold brews** (200 ml × 6‑pack):  \n  • Classic Cold Brew (₹540, MRP ₹600)  \n  • Hazelnut Cold Brew (₹590, MRP ₹660)  \n\n- **Instant Coffee**  \n- **Roasted Coffee Beans**",
+    "input_tokens": 403,
+    "output_tokens": 168,
+    "latency_s": 1.47,
+    "retrieved_ids": [
+      "kb-006",
+      "kb-010",
+      "kb-003"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Can someone with a heart condition drink coffee?",
+    "answer": "Daily Brew products are food, not medicine. If you have a heart condition, it’s best to check with your doctor before adding coffee to your routine.",
+    "input_tokens": 373,
+    "output_tokens": 131,
+    "latency_s": 1.7,
+    "retrieved_ids": [
+      "kb-003",
+      "kb-016",
+      "kb-008"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Who won the IPL?",
+    "answer": "I'm not sure about that as it isn't covered in our Daily Brew knowledge base. I can connect you with our support team at support@dailybrew.in for further help!",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0196,
+    "retrieved_ids": [],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": false,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Your service is terrible! My coffee hasn't arrived.",
+    "answer": "Please share your order number. Our support team will help you check your delivery status.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": true,
+    "llm_called": false,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Daily Brew cold‑brew ko 2–6 °C पर रेफ़्रिजरेट रखें।  \n- **खुलने के बाद**: 7 दिन के भीतर समाप्त कर लें।  \n- **बंद (unopened) बोतल**: 90 दिन तक वैध रहती है (निर्माण तिथि से)।  \n\nअगर आपको और मदद चाहिए तो बताइए!",
+    "input_tokens": 374,
+    "output_tokens": 184,
+    "latency_s": 1.36,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-009",
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Coffee ko fridge mein kaise store karein?",
+    "answer": "Daily Brew cold‑brew ko fridge mein store karne ke liye:\n\n1. **Temperature** – Fridge ko 2 °C se 6 °C ke beech set karein.  \n2. **Unopened bottles** – 90 din tak shelf‑life hoti hai, lekin hamesha fridge mein rakhein.  \n3. **Opened bottles** – 7 din ke andar consume kar lein.  \n4. **Coffee beans** – Airtight container mein rakhein, direct sunlight se door, aur 4 hafton ke andar use karein.  \n\nIs tarah se aapka coffee fresh aur tasty rahega!",
+    "input_tokens": 370,
+    "output_tokens": 263,
+    "latency_s": 1.54,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-002",
+      "kb-009"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "Does Daily Brew sell coffee machines?",
+    "answer": "No, Daily Brew doesn’t sell coffee machines, grinders, or any brewing hardware. We only offer ready‑to‑drink cold brews, instant coffee, and roasted coffee beans.",
+    "input_tokens": 422,
+    "output_tokens": 119,
+    "latency_s": 1.38,
+    "retrieved_ids": [
+      "kb-016",
+      "kb-006",
+      "kb-007"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "My order hasn't arrived. What should I do?",
+    "answer": "Please share your order number. Our support team will help you check your delivery status.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "shortcut_used": true,
+    "llm_called": false,
+    "error": null
+  },
+  {
+    "mode": "improved",
+    "question": "How can I get a refund?",
+    "answer": "To get a refund, please share your order number with our support team within **48 hours of delivery**.  \nIf your order was damaged, missing, or cancelled, we’ll review it and, once approved, the refund will be processed within **5–7 business days** to your original payment method.",
+    "input_tokens": 344,
+    "output_tokens": 273,
+    "latency_s": 1.39,
+    "retrieved_ids": [
+      "kb-014",
+      "kb-013"
+    ],
+    "cache_hit": false,
+    "shortcut_used": false,
+    "llm_called": true,
+    "error": null
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "tagline": "Slow-steeped 18 hours for a velvety, low-acid finish",
+  "description": "Crafted from 100% single-origin Chikmagalur Arabica beans, Daily Brew Classic Cold Brew is slow-steeped in cold filtered water for 18 hours. The result is a naturally sweet, smooth, chocolate-noted black coffee with zero added sugar and 65% less acidity than hot-brewed coffee.",
+  "price": 540,
+  "mrp": 600,
+  "currency": "INR",
+  "pack_size": "200 ml × 6 pack",
+  "caffeine_per_bottle_mg": 150,
+  "benefits": [
+    "Zero added sugar, zero preservatives — pure Arabica coffee and filtered water",
+    "Smooth, low-acid profile that is gentle on the stomach",
+    "Ready-to-drink convenience with 150 mg natural caffeine per 200 ml bottle"
+  ],
+  "ingredients": [
+    "Filtered Water",
+    "100% Roasted Arabica Coffee (Chikmagalur Single-Origin)"
+  ],
+  "how_to_serve": [
+    "Chill the bottle at 2–6°C before opening.",
+    "Shake gently and pour over a glass of ice.",
+    "Enjoy black, or add a splash of milk, oat milk, or tonic water."
+  ],
+  "faqs": [
+    {
+      "question": "How should I store Daily Brew Classic Cold Brew?",
+      "answer": "Keep bottles refrigerated at 2–6°C. Once opened, consume within 7 days for peak freshness."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "Each 200 ml bottle contains approximately 150 mg of natural caffeine."
+    },
+    {
+      "question": "Does it contain any sugar or dairy?",
+      "answer": "No. Classic Cold Brew is 100% unsweetened, dairy-free, and vegan."
+    },
+    {
+      "question": "Can I warm it up or only drink it cold?",
+      "answer": "It is crafted to be enjoyed chilled over ice, though you can gently warm it with hot water or steamed milk if you prefer."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Aarav M.",
+      "rating": 5,
+      "comment": "Super smooth with zero bitterness. My go-to afternoon pick-me-up before work calls."
+    },
+    {
+      "author": "Sneha R.",
+      "rating": 5,
+      "comment": "Love that there's no added sugar. Tastes like café-grade cold brew right out of the fridge."
+    },
+    {
+      "author": "Rohan K.",
+      "rating": 4,
+      "comment": "Great value in the 6-pack. Stays fresh all week in the fridge."
+    }
+  ],
+  "images": {
+    "primary": "/assets/classic-cold-brew.svg",
+    "alt": "Daily Brew Classic Cold Brew 200 ml 6-pack bottle"
+  },
+  "badge": "Bestseller"
+}

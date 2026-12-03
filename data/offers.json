@@ -1,0 +1,14 @@
+{
+  "offers": [
+    {
+      "id": "offer-brew15",
+      "title": "FLAT 15% OFF",
+      "description": "Enjoy 15% off on all Daily Brew Cold Brew 6-packs. Limited-time seasonal offer!",
+      "discount_percent": 15,
+      "coupon_code": "BREW15",
+      "start_date": "2026-11-01",
+      "end_date": "2026-12-31",
+      "enabled": true
+    }
+  ]
+}

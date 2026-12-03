@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew — Artisanal Cold Brew Coffee</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="promo-banner" class="promo-banner hidden" role="region" aria-label="Promotional Offer"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link">
+        <span class="brand-mark">DB</span>
+        <span class="brand-name">DAILY BREW</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="active">Home</a>
+        <a href="/products.html">Products</a>
+        <a href="/product.html?id=classic-cold-brew">Product Details</a>
+        <a href="/assistant.html">Brew Buddy AI</a>
+        <a href="/dashboard.html">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-eyebrow">100% Chikmagalur Arabica</span>
+          <h1 class="hero-title">Slow-Steeped Cold Brew, Crafted for Every Day.</h1>
+          <p class="hero-desc">
+            Steeped cold for 18 hours for a naturally sweet, velvety, low-acid cup. Zero added sugar, zero preservatives, ready to pour straight from your fridge.
+          </p>
+          <div class="hero-actions">
+            <a href="/products.html" class="btn btn-primary">Shop Now</a>
+            <a href="/assistant.html" class="btn btn-outline">Ask Brew Buddy AI</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="/assets/hero-coffee.svg" alt="Daily Brew 18-hour cold-steeped iced coffee" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Featured Cold Brews</h2>
+        <p class="section-subtitle">Loaded dynamically from our product catalog. Choose your favourite 200 ml × 6 pack.</p>
+        <div id="featured-products" class="grid-2">
+          <div class="empty-state">Loading featured products...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Why Daily Brew?</h2>
+        <p class="section-subtitle">Small-batch craft meets everyday convenience.</p>
+        <div class="grid-3">
+          <article class="card">
+            <h3>18-Hour Cold Steep</h3>
+            <p style="margin-top:8px;color:var(--muted);">Cold extraction brings out rich chocolate and caramel notes with 65% less acidity than hot coffee.</p>
+          </article>
+          <article class="card">
+            <h3>Zero Added Sugar</h3>
+            <p style="margin-top:8px;color:var(--muted);">Just pure filtered water, single-origin Arabica, and natural roasted extracts—nothing artificial.</p>
+          </article>
+          <article class="card">
+            <h3>Ready in Seconds</h3>
+            <p style="margin-top:8px;color:var(--muted);">Keep chilled at 2–6°C and pour over ice anytime. Stays fresh for 7 days after opening.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Loved by Coffee Drinkers</h2>
+        <div class="grid-3" style="margin-top:20px;">
+          <article class="card">
+            <p>"Super smooth with zero bitterness. My go-to afternoon pick-me-up before work calls."</p>
+            <strong style="display:block;margin-top:10px;">— Aarav M.</strong>
+          </article>
+          <article class="card">
+            <p>"The hazelnut aroma is amazing without being sugary. Tastes incredible with oat milk."</p>
+            <strong style="display:block;margin-top:10px;">— Meera S.</strong>
+          </article>
+          <article class="card">
+            <p>"Great value in the 6-pack. Stays fresh all week in the fridge."</p>
+            <strong style="display:block;margin-top:10px;">— Rohan K.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;">
+        <div style="max-width:600px;">
+          <h2 class="section-title">Meet Brew Buddy, Your AI Coffee Assistant</h2>
+          <p style="color:var(--muted);">
+            Have questions about storage, home brewing ratios, caffeine content, delivery times, or refunds? Chat with Brew Buddy in English or Hinglish.
+          </p>
+        </div>
+        <a href="/assistant.html" class="btn btn-gold">Chat with Brew Buddy</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:var(--gold);font-size:1.1rem;">DAILY BREW</strong>
+        <p style="margin-top:8px;color:var(--border);">100% Chikmagalur Arabica Cold Brew &amp; AI-Powered Customer Support.</p>
+      </div>
+      <div>
+        <strong>Explore</strong>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+          <a href="/products.html">All Products</a>
+          <a href="/assistant.html">Brew Buddy AI</a>
+          <a href="/dashboard.html">Analytics Dashboard</a>
+        </div>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p style="margin-top:8px;color:var(--border);">support@dailybrew.in<br />Mon–Sat, 9 AM – 7 PM IST</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

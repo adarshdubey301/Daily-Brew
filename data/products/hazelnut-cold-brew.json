@@ -1,0 +1,66 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "tagline": "Rich roasted hazelnut aroma meets 18-hour cold-steeped Arabica",
+  "description": "Daily Brew Hazelnut Cold Brew pairs our signature 18-hour Chikmagalur Arabica cold brew with natural roasted hazelnut extract. Balanced, nutty, and aromatic without artificial syrups or refined sugar—perfect for a café-style iced coffee at home.",
+  "price": 590,
+  "mrp": 660,
+  "currency": "INR",
+  "pack_size": "200 ml × 6 pack",
+  "caffeine_per_bottle_mg": 145,
+  "benefits": [
+    "Infused with natural roasted hazelnut essence—no artificial syrups",
+    "Zero refined sugar and only 12 kcal per 200 ml bottle",
+    "Silky mouthfeel with 145 mg natural caffeine to power through your day"
+  ],
+  "ingredients": [
+    "Filtered Water",
+    "100% Roasted Arabica Coffee (Chikmagalur Single-Origin)",
+    "Natural Roasted Hazelnut Extract"
+  ],
+  "how_to_serve": [
+    "Keep chilled at 2–6°C and shake lightly before pouring.",
+    "Serve over ice cubes for a crisp, nutty black cold brew.",
+    "Pair with almond or dairy milk for an effortless iced hazelnut latte."
+  ],
+  "faqs": [
+    {
+      "question": "Is Daily Brew Hazelnut Cold Brew sweetened?",
+      "answer": "No, it has zero added sugar. The hazelnut note comes from natural roasted hazelnut extract."
+    },
+    {
+      "question": "Does it contain tree nuts or allergens?",
+      "answer": "It uses natural hazelnut flavouring extract. If you have a severe nut allergy, please check the label or consult your doctor."
+    },
+    {
+      "question": "How long does it stay fresh?",
+      "answer": "Store refrigerated at 2–6°C and finish within 7 days after opening."
+    },
+    {
+      "question": "How does it compare to Classic Cold Brew?",
+      "answer": "It has the same smooth 18-hour Arabica base as Classic, with a warm, nutty roasted hazelnut finish."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Meera S.",
+      "rating": 5,
+      "comment": "The hazelnut aroma is amazing without being sugary. Tastes incredible with oat milk."
+    },
+    {
+      "author": "Vikram D.",
+      "rating": 5,
+      "comment": "Finally a flavoured cold brew that doesn't taste artificial. Ordered my second pack!"
+    },
+    {
+      "author": "Ananya P.",
+      "rating": 4,
+      "comment": "Smooth, nutty, and refreshing. Great for summer afternoons."
+    }
+  ],
+  "images": {
+    "primary": "/assets/hazelnut-cold-brew.svg",
+    "alt": "Daily Brew Hazelnut Cold Brew 200 ml 6-pack bottle"
+  },
+  "badge": "New Flavour"
+}

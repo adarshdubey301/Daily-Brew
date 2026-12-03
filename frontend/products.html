@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Daily Brew</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="promo-banner" class="promo-banner hidden" role="region" aria-label="Promotional Offer"></div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="brand-link">
+        <span class="brand-mark">DB</span>
+        <span class="brand-name">DAILY BREW</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main Navigation">
+        <a href="/">Home</a>
+        <a href="/products.html" class="active">Products</a>
+        <a href="/product.html?id=classic-cold-brew">Product Details</a>
+        <a href="/assistant.html">Brew Buddy AI</a>
+        <a href="/dashboard.html">Analytics</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title">Our Cold Brew Collection</h1>
+      <p class="section-subtitle">
+        Every product card below is rendered dynamically from JSON configuration files. Select any pack to view full ingredients, serving tips, FAQs, and reviews.
+      </p>
+      <div id="products-grid" class="grid-2">
+        <div class="empty-state">Loading products...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:var(--gold);font-size:1.1rem;">DAILY BREW</strong>
+        <p style="margin-top:8px;color:var(--border);">100% Chikmagalur Arabica Cold Brew.</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+          <a href="/">Home</a>
+          <a href="/assistant.html">Brew Buddy AI</a>
+          <a href="/dashboard.html">Analytics</a>
+        </div>
+      </div>
+      <div>
+        <strong>Support</strong>
+        <p style="margin-top:8px;color:var(--border);">support@dailybrew.in</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
